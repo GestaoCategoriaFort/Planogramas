@@ -38,36 +38,32 @@
     "desde": "2026-09-28"
   },
   "08 - Dietas Especiais e Matinais @ Achocolatado em Pó.pdf": {
-    "data": "20/08/2026",
-    "status": ""
+    "data": "20/08/2026"
   },
   "08 - Dietas Especiais e Matinais @ Café Premium e Cápsulas.pdf": {
-    "data": "02/09/2026",
-    "status": ""
+    "data": "02/09/2026"
   },
   "08 - Dietas Especiais e Matinais @ Café Solúvel.pdf": {
-    "data": "02/09/2026",
-    "status": ""
+    "data": "18/12/2026",
+    "status": "atualizado",
+    "desde": "2026-12-18"
   },
   "08 - Dietas Especiais e Matinais @ Café Vácuo.pdf": {
-    "data": "02/09/2026",
-    "status": ""
+    "data": "18/12/2026",
+    "status": "atualizado",
+    "desde": "2026-12-18"
   },
   "08 - Dietas Especiais e Matinais @ Cereal Matinal.pdf": {
-    "data": "20/08/2026",
-    "status": ""
+    "data": "20/08/2026"
   },
   "08 - Dietas Especiais e Matinais @ Chás e Erva Mate.pdf": {
-    "data": "02/09/2026",
-    "status": ""
+    "data": "02/09/2026"
   },
   "08 - Dietas Especiais e Matinais @ Leite em Pó.pdf": {
-    "data": "20/08/2026",
-    "status": ""
+    "data": "20/08/2026"
   },
   "08 - Dietas Especiais e Matinais @ Nutrição Infantil.pdf": {
-    "data": "18/08/2026",
-    "status": ""
+    "data": "18/08/2026"
   },
   "16 - Higiene Infantil e Papel Higiênico @ Papel Higiênico.pdf": {
     "data": "13/08/2026",
@@ -135,6 +131,16 @@
     "desde": "2026-12-18"
   },
   "Downloads @ Conservas.pdf": {
+    "data": "17/12/2026",
+    "status": "novo",
+    "desde": "2026-12-18"
+  },
+  "08 - Dietas Especiais e Matinais @ Cafés Especiais.pdf": {
+    "data": "18/12/2026",
+    "status": "atualizado",
+    "desde": "2026-12-18"
+  },
+  "17 - Culinários @ Conservas.pdf": {
     "data": "17/12/2026",
     "status": "novo",
     "desde": "2026-12-18"
